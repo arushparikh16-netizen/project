@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Reality Check</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header>
+            <h1>🔍 AI Reality Check</h1>
+            <p>Analyze text for facts, depth, and clarity.</p>
+        </header>
+
+        <main>
+            <div class="input-section card">
+                <textarea id="textInput" placeholder="Paste a student answer, news article, or AI-generated text here..."></textarea>
+                <button id="analyzeBtn" onclick="analyzeText()">Analyze Text</button>
+            </div>
+
+            <!-- Loading Spinner -->
+            <div id="loader" class="hidden">
+                <div class="spinner"></div>
+                <p>Analyzing context, checking facts, and grading...</p>
+            </div>
+
+            <!-- Results Section -->
+            <div id="results" class="hidden">
+                
+                <div class="scores-grid">
+                    <div class="score-card">
+                        <h3>Accuracy</h3>
+                        <div class="score-circle" id="score-accuracy">0</div>
+                    </div>
+                    <div class="score-card">
+                        <h3>Clarity</h3>
+                        <div class="score-circle" id="score-clarity">0</div>
+                    </div>
+                    <div class="score-card">
+                        <h3>Depth</h3>
+                        <div class="score-circle" id="score-depth">0</div>
+                    </div>
+                </div>
+
+                <div class="card result-card">
+                    <h2>✅ Fact Check</h2>
+                    <p id="factCheckText">Loading...</p>
+                </div>
+
+                <div class="card result-card">
+                    <h2>❌ Mistakes Detected</h2>
+                    <ul id="mistakesList"></ul>
+                </div>
+
+                <div class="card result-card">
+                    <h2>🧠 Understanding Level</h2>
+                    <p id="understandingText">Loading...</p>
+                </div>
+
+                <div class="card result-card">
+                    <h2>❓ Follow-up Questions</h2>
+                    <ul id="questionsList"></ul>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
